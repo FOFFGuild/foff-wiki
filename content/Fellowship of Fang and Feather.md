@@ -1,1 +1,1 @@
-The guild!
+The fellowship of fang and feather is a guild!
