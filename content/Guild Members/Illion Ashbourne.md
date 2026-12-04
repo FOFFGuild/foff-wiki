@@ -1,7 +1,7 @@
 >[!infobox]
 > ## Illion Ashbourne
 > ![[ashbourne.png|200]]
-> ### General Info
+> ###
 > |  |  |
 > |  ----|  ----|
 > | **Pronouns** | He/They |

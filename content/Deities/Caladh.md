@@ -1,6 +1,5 @@
 >[!infobox]
 > ## Caladh
-> ### General Info
 > |  |  |
 > |  ----|  ----|
 > | **Pronouns** | They/Them |
