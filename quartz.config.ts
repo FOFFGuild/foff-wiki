@@ -34,7 +34,7 @@ const config: QuartzConfig = {
           gray: "#b8b8b8",
           darkgray: "#4e4e4e",
           dark: "#1d1d1dff",
-          secondary: "#204d2dff",
+          secondary: "rgb(77, 32, 32)",
           tertiary: "#8492a5ff",
           highlight: "rgba(143, 159, 169, 0.15)",
           textHighlight: "#fff23688",
