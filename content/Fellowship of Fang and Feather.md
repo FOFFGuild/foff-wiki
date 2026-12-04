@@ -1,1 +1,1 @@
-The fellowship of fang and feather is a guild!
+The fellowship of fang and feather is a guild of unique characters who adventure together across the lands.
