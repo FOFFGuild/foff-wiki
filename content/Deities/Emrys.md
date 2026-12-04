@@ -1,6 +1,6 @@
 >[!infobox]
 > ## Emrys
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Pronouns** | ?/? |

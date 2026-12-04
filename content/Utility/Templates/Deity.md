@@ -1,6 +1,6 @@
 >[!infobox]
 > ## Name
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Pronouns** | ?/? |

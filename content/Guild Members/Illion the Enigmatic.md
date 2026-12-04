@@ -1,7 +1,7 @@
 >[!infobox]
 > ## Illion the Enigmatic
 > ![[enigmatic.png|200]]
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Pronouns** | Any |

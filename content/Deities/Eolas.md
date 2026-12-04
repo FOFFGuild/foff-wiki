@@ -1,6 +1,6 @@
 >[!infobox]
 > ## Eolas
-> ### General Info
+> ### 
 > |  |  |
 > |  ----|  ----|
 > | **Pronouns** | ?/? |
